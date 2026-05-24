@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Photography & Videos | Cyrus C. Felix</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="icon" type="image/png" href="assets/icon.png">
+</head>
+
+<body>
+
+    <!-- CUSTOM CURSOR -->
+    <div class="cursor-dot"></div>
+    <div class="cursor-ring"></div>
+
+    <!-- PARTICLE BACKGROUND -->
+    <canvas id="particle-canvas"></canvas>
+
+    <!-- NAVBAR -->
+    <nav class="navbar glass-blur">
+        <div class="container nav-wrapper">
+
+            <a href="index.html" class="navbar-brand">
+                <img src="assets/icon.png" alt="Icon" class="nav-logo">
+                KALIX
+            </a>
+
+            <div class="menu-toggle" id="menu-toggle">☰</div>
+
+            <ul class="navbar-nav" id="nav-links">
+                <li><a class="nav-link" href="index.html">Home</a></li>
+                <li><a class="nav-link" href="skills.html">Skills</a></li>
+                <li><a class="nav-link" href="projects.html">Projects</a></li>
+                <li><a class="nav-link" href="contacts.html">Contact</a></li>
+            </ul>
+
+        </div>
+    </nav>
+
+    <!-- OVERLAY -->
+    <div class="overlay"></div>
+
+    <!-- PHOTOGRAPHY / VIDEOS GALLERY -->
+    <section id="photos" class="section">
+        <div class="container">
+
+            <h2 class="section-title reveal">Photography & Videos Gallery</h2>
+
+            <!-- BACK BUTTON -->
+            <div style="margin-top: 40px; text-align: center;" class="reveal">
+                <a href="projects.html" class="btn btn-primary">← Back to Projects</a>
+            </div>
+
+            <div class="gallery-grid reveal-stagger">
+
+                <!-- IMAGES -->
+                <div class="custom-card cert-card" data-type="image" data-src="assets/pic1.jpg">
+                    <img src="assets/pic1.jpg" alt="Photography 1" style="width: 100%; border-radius: 10px;">
+                </div>
+
+                <div class="custom-card cert-card" data-type="image" data-src="assets/pic2.jpg">
+                    <img src="assets/pic2.jpg" alt="Photography 2" style="width: 100%; border-radius: 10px;">
+                </div>
+
+                <div class="custom-card cert-card" data-type="image" data-src="assets/pic3.jpg">
+                    <img src="assets/pic3.jpg" alt="Photography 3" style="width: 100%; border-radius: 10px;">
+                </div>
+
+                <div class="custom-card cert-card" data-type="image" data-src="assets/pic4.jpg">
+                    <img src="assets/pic4.jpg" alt="Photography 4" style="width: 100%; border-radius: 10px;">
+                </div>
+
+                <div class="custom-card cert-card" data-type="image" data-src="assets/pic5.jpg">
+                    <img src="assets/pic5.jpg" alt="Photography 5" style="width: 100%; border-radius: 10px;">
+                </div>
+
+                <div class="custom-card cert-card" data-type="image" data-src="assets/pic6.jpg">
+                    <img src="assets/pic6.jpg" alt="Photography 6" style="width: 100%; border-radius: 10px;">
+                </div>
+
+                <div class="custom-card cert-card" data-type="image" data-src="assets/pic7.jpg">
+                    <img src="assets/pic7.jpg" alt="Photography 7" style="width: 100%; border-radius: 10px;">
+                </div>
+                
+                <div class="custom-card cert-card" data-type="image" data-src="assets/pic8.jpg">
+                    <img src="assets/pic8.jpg" alt="Photography 8" style="width: 100%; border-radius: 10px;">
+                </div>
+
+                <div class="custom-card cert-card" data-type="image" data-src="assets/pic9.jpg">
+                    <img src="assets/pic9.jpg" alt="Photography 9" style="width: 100%; border-radius: 10px;">
+                </div>
+
+                <!-- NOTE: duplicate pic10.jpg removed (was listed twice in original) -->
+                <div class="custom-card cert-card" data-type="image" data-src="assets/pic10.jpg">
+                    <img src="assets/pic10.jpg" alt="Photography 10" style="width: 100%; border-radius: 10px;">
+                </div>
+
+                <div class="custom-card cert-card" data-type="image" data-src="assets/pic11.jpg">
+                    <img src="assets/pic11.jpg" alt="Photography 11" style="width: 100%; border-radius: 10px;">
+                </div>
+
+                <div class="custom-card cert-card" data-type="image" data-src="assets/pic12.jpg">
+                    <img src="assets/pic12.jpg" alt="Photography 12" style="width: 100%; border-radius: 10px;">
+                </div>
+
+                <div class="custom-card cert-card" data-type="image" data-src="assets/pic13.jpg">
+                    <img src="assets/pic13.jpg" alt="Photography 13" style="width: 100%; border-radius: 10px;">
+                </div>
+
+                <div class="custom-card cert-card" data-type="image" data-src="assets/pic14.jpg">
+                    <img src="assets/pic14.jpg" alt="Photography 14" style="width: 100%; border-radius: 10px;">
+                </div>
+
+                <div class="custom-card cert-card" data-type="video" data-src="assets/vid1.mp4">
+                    <img src="assets/kuyakim.png" alt="Video Preview" style="width: 100%; border-radius: 10px;">
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- CERTIFICATE MODAL -->
+    <div class="cert-modal" id="certModal">
+
+        <span class="cert-close" id="certClose">×</span>
+
+        <!-- IMAGE VIEWER -->
+        <img id="certModalImg" src="" alt="Preview" style="display: none; max-width: 90%; max-height: 85%; border-radius: 12px;">
+
+        <!-- VIDEO VIEWER -->
+        <video id="certModalVideo" controls style="display: none; max-width: 90%; max-height: 85%; border-radius: 12px;"></video>
+
+    </div>
+
+    <!-- BACK TO TOP -->
+    <button id="backToTop" class="back-to-top">↑</button>
+
+    <!-- JS -->
+    <script src="js/main.js" defer></script>
+
+</body>
+
+</html>

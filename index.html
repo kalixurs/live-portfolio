@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio | Cyrus C. Felix</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="icon" type="image/png" href="assets/icon.png">
+</head>
+
+<body>
+
+    <!-- CUSTOM CURSOR -->
+    <div class="cursor-dot"></div>
+    <div class="cursor-ring"></div>
+
+    <!-- PARTICLE BACKGROUND -->
+    <canvas id="particle-canvas"></canvas>
+
+    <!-- NAVBAR -->
+    <nav class="navbar glass-blur">
+        <div class="container nav-wrapper">
+
+            <a href="index.html" class="navbar-brand">
+                <img src="assets/icon.png" alt="Icon" class="nav-logo">
+                KALIX
+            </a>
+
+            <div class="menu-toggle" id="menu-toggle">☰</div>
+
+            <ul class="navbar-nav" id="nav-links">
+                <li><a class="nav-link" href="index.html">Home</a></li>
+                <li><a class="nav-link" href="skills.html">Skills</a></li>
+                <li><a class="nav-link" href="projects.html">Projects</a></li>
+                <li><a class="nav-link" href="contacts.html">Contact</a></li>
+            </ul>
+
+        </div>
+    </nav>
+
+    <!-- OVERLAY -->
+    <div class="overlay"></div>
+
+    <!-- HERO -->
+    <section id="home" class="section hero">
+
+        <div class="carousel">
+            <div class="carousel-track">
+
+                <!-- SET 1 (original) -->
+                <img src="assets/kalixurs.jpg"  alt="">
+                <img src="assets/kalixurs1.jpg" alt="">
+                <img src="assets/kalixurs2.jpg" alt="">
+                <img src="assets/kalixurs3.jpg" alt="">
+                <img src="assets/kalixurs4.jpg" alt="">
+                <img src="assets/kalixurs5.jpg" alt="">
+                <img src="assets/kalixurs6.jpg" alt="">
+                <img src="assets/kalixurs7.jpg" alt="">
+                <img src="assets/kalixurs8.jpg" alt="">
+                <img src="assets/kalixurs9.jpg" alt="">
+
+                <!-- SET 2 (duplicate for seamless loop) -->
+                <img src="assets/kalixurs.jpg"  alt="" aria-hidden="true">
+                <img src="assets/kalixurs1.jpg" alt="" aria-hidden="true">
+                <img src="assets/kalixurs2.jpg" alt="" aria-hidden="true">
+                <img src="assets/kalixurs3.jpg" alt="" aria-hidden="true">
+                <img src="assets/kalixurs4.jpg" alt="" aria-hidden="true">
+                <img src="assets/kalixurs5.jpg" alt="" aria-hidden="true">
+                <img src="assets/kalixurs6.jpg" alt="" aria-hidden="true">
+                <img src="assets/kalixurs7.jpg" alt="" aria-hidden="true">
+                <img src="assets/kalixurs8.jpg" alt="" aria-hidden="true">
+                <img src="assets/kalixurs9.jpg" alt="" aria-hidden="true">
+
+            </div>
+        </div>
+
+        <div class="container">
+
+            <h1 class="title">Cyrus C. Felix</h1>
+
+            <h2 id="dynamic-text" class="dynamic-text"></h2>
+
+            <div class="hero-buttons">
+                <a href="projects.html" class="btn btn-primary">View Projects</a>
+                <a href="assets/FELIX_CV.pdf" class="btn btn-outline" download>CV / RESUME</a>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- VIDEO -->
+    <div class="video-container reveal">
+        <div class="video-wrapper">
+            <iframe width="560" height="315" src="https://www.youtube.com/embed/OgulpHh46q4?si=JC8_dh9dnCEYJXue" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+    </div>
+
+    <!-- CERTIFICATES -->
+    <section class="section reveal">
+
+        <div class="container">
+
+            <h2 class="section-title">Certificates</h2>
+
+            <div class="cert-wrapper">
+
+                <!-- LEFT BUTTON -->
+                <button class="cert-nav left" id="certLeft">‹</button>
+
+                <!-- SCROLL AREA -->
+                <div class="cert-scroll" id="certScroll">
+                    <div class="cert-card"><img src="assets/certificate.png"></div>
+                    <div class="cert-card"><img src="assets/certificate1.png"></div>
+                    <div class="cert-card"><img src="assets/certificate2.png"></div>
+                    <div class="cert-card"><img src="assets/certificate3.png"></div>
+                    <div class="cert-card"><img src="assets/certificate4.png"></div>
+                    <div class="cert-card"><img src="assets/certificate5.png"></div>
+                    <div class="cert-card"><img src="assets/certificate6.png"></div>
+                    <div class="cert-card"><img src="assets/certificate7.png"></div>
+                    <div class="cert-card"><img src="assets/certificate8.png"></div>
+                    <div class="cert-card"><img src="assets/certificate9.png"></div>
+                    <div class="cert-card"><img src="assets/certificate10.jpg"></div>
+                    <div class="cert-card"><img src="assets/certificate11.jpg"></div>
+                </div>
+
+                <!-- RIGHT BUTTON -->
+                <button class="cert-nav right" id="certRight">›</button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- FOOTER -->
+    <footer id="contact" class="section footer">
+
+        <h2>Get In Touch</h2>
+        <p>Let's build something amazing together.</p>
+
+        <a href="contacts.html" class="btn-outline">
+            Contact Me
+        </a>
+
+        <!-- SOCIAL ICONS -->
+        <div class="footer-icons">
+
+            <a href="https://www.facebook.com/cyrus.cruzfelix.9"
+               target="_blank"
+               class="footer-icon"
+               aria-label="Facebook">
+                <img src="assets/facebook.png" alt="Facebook">
+            </a>
+
+            <a href="mailto:cyruscruzfelix@gmail.com"
+               class="footer-icon"
+               aria-label="Gmail">
+                <img src="assets/gmail.png" alt="Gmail">
+            </a>
+
+            <a href="https://discord.com/users/762679639222517832"
+               target="_blank"
+               class="footer-icon"
+               aria-label="Discord">
+                <img src="assets/discord.png" alt="Discord">
+            </a>
+
+        </div>
+
+        <p class="copyright">
+            2026 Cyrus C. Felix Portfolio
+        </p>
+
+    </footer>
+
+    <!-- CERTIFICATE MODAL -->
+    <div class="cert-modal" id="certModal">
+
+        <span class="cert-close" id="certClose">×</span>
+
+        <img id="certModalImg" src="" alt="Certificate Preview" style="display:none;">
+
+    </div>
+
+    <!-- BACK TO TOP -->
+    <button id="backToTop" class="back-to-top">↑</button>
+
+    <!-- JS -->
+    <script src="js/main.js" defer></script>
+
+</body>
+
+</html>

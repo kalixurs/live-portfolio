@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Works | Cyrus C. Felix</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="icon" type="image/png" href="assets/icon.png">
+</head>
+
+<body>
+
+    <!-- CUSTOM CURSOR -->
+    <div class="cursor-dot"></div>
+    <div class="cursor-ring"></div>
+
+    <!-- PARTICLE BACKGROUND -->
+    <canvas id="particle-canvas"></canvas>
+
+    <!-- NAVBAR -->
+    <nav class="navbar glass-blur">
+        <div class="container nav-wrapper">
+
+            <a href="index.html" class="navbar-brand">
+                <img src="assets/icon.png" alt="Icon" class="nav-logo">
+                KALIX
+            </a>
+
+            <div class="menu-toggle" id="menu-toggle">☰</div>
+
+            <ul class="navbar-nav" id="nav-links">
+                <li><a class="nav-link" href="index.html">Home</a></li>
+                <li><a class="nav-link" href="skills.html">Skills</a></li>
+                <li><a class="nav-link" href="projects.html">Projects</a></li>
+                <li><a class="nav-link" href="contacts.html">Contact</a></li>
+            </ul>
+
+        </div>
+    </nav>
+
+    <!-- OVERLAY -->
+    <div class="overlay"></div>
+
+    <!-- WORKS GALLERY -->
+    <section id="works" class="section">
+        <div class="container">
+
+            <h2 class="section-title reveal">Works Gallery</h2>
+
+            <!-- BACK BUTTON -->
+            <div style="margin-top: 40px; text-align: center;" class="reveal">
+                <a href="projects.html" class="btn btn-primary">← Back to Projects</a>
+            </div>
+
+            <div class="gallery-grid reveal-stagger">
+
+                <!-- WORK 1 (LINK) -->
+                <div class="custom-card cert-card" data-type="link" data-src="assets/ORIGAMI/index.html">
+                    <img src="assets/ORIGAMI/Images/favicon.png" alt="Work 1" style="width: 100%; border-radius: 10px;">
+                </div>
+
+                <!-- WORK 2 (LINK) -->
+                <div class="custom-card cert-card" data-type="link" data-src="https://www.figma.com/proto/t68kfVjxX18eAyCis28KIr/FurReal-Group5_Felix_Maneclang_Lucena_BSIT1-2?page-id=0%3A1&node-id=10-90&starting-point-node-id=10%3A142&t=3cSCbAjAlZYMgEH4-1">
+                    <img src="assets/FurReal.png" alt="Work 2" style="width: 100%; border-radius: 10px;">
+                </div>
+
+                <!-- WORK 3 (LINK) -->
+                <div class="custom-card cert-card" data-type="link" data-src="https://www.figma.com/design/D4M4jfYguvKKVLJdL5TLxS/FELIX--Cyrus-C.---BSIT-1-2---Studdy?node-id=3-2&t=zeeoI2M4k80um2fW-1">
+                    <img src="assets/studdy.png" alt="Work 3" style="width: 100%; border-radius: 10px;">
+                </div>      
+
+                <!-- WORK 4 (LINK) -->
+                <div class="custom-card cert-card" data-type="link" data-src="https://iiigroupict.wixsite.com/eggcitingg?fbclid=IwY2xjawRQBwxleHRuA2FlbQIxMQBzcnRjBmFwcF9pZAwzNTA2ODU1MzE3MjgAAR6Xe_5G8bGBLhSDhuteVGdSEoy7B2UKsujtKMMHMlIwpUh5HAt3iUS2M1oFaw_aem_FW8ghZ4vkacUOl81gmfk1A">
+                    <img src="assets/eggciting.png" alt="Work 4" style="width: 100%; border-radius: 10px;">
+                </div>
+
+                <!-- WORK 5 -->
+                <div class="custom-card cert-card" data-type="video" data-src="assets/eggcitingvid.mp4">
+                    <img src="assets/thumbeggciting.png" alt="Video Preview" style="width: 100%; border-radius: 10px;">
+                </div>
+
+                <!-- WORK 6 -->
+                <div class="custom-card cert-card" data-type="video" data-src="assets/video1.mp4">
+                    <img src="assets/thumbvid1.png" alt="Video Preview" style="width: 100%; border-radius: 10px;">
+                </div>
+
+                <!-- WORK 7 (LINK) -->
+                <div class="custom-card cert-card" data-type="link" data-src="https://youtu.be/pub_kZrkbXs?si=SGJo5iPi0cvB6dOK">
+                    <img src="assets/capital.png" alt="Work 7" style="width: 100%; border-radius: 10px;">
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- CERTIFICATE MODAL -->
+    <div class="cert-modal" id="certModal">
+
+        <span class="cert-close" id="certClose">×</span>
+
+        <!-- IMAGE VIEWER -->
+        <img id="certModalImg" src="" alt="Preview" style="max-width: 90%; max-height: 85%; border-radius: 12px; display: none;">
+
+        <!-- VIDEO VIEWER -->
+        <video id="certModalVideo" controls style="display: none; max-width: 90%; max-height: 85%; border-radius: 12px;"></video>
+
+    </div>
+
+    <!-- BACK TO TOP -->
+    <button id="backToTop" class="back-to-top">↑</button>
+
+    <!-- JS -->
+    <script src="js/main.js" defer></script>
+
+</body>
+
+</html>

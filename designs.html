@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Designs | Cyrus C. Felix</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="icon" type="image/png" href="assets/icon.png">
+</head>
+<body>
+
+    <!-- CUSTOM CURSOR -->
+    <div class="cursor-dot"></div>
+    <div class="cursor-ring"></div>
+
+    <!-- PARTICLE BACKGROUND -->
+    <canvas id="particle-canvas"></canvas>
+
+    <!-- NAVBAR -->
+    <nav class="navbar glass-blur">
+        <div class="container nav-wrapper">
+
+            <a href="index.html" class="navbar-brand">
+                <img src="assets/icon.png" alt="Icon" class="nav-logo">
+                KALIX
+            </a>
+
+            <div class="menu-toggle" id="menu-toggle">☰</div>
+
+            <ul class="navbar-nav" id="nav-links">
+                <li><a class="nav-link" href="index.html">Home</a></li>
+                <li><a class="nav-link" href="skills.html">Skills</a></li>
+                <li><a class="nav-link" href="projects.html">Projects</a></li>
+                <li><a class="nav-link" href="contacts.html">Contact</a></li>
+            </ul>
+
+        </div>
+    </nav>
+
+    <div class="overlay"></div>
+
+    <!-- DESIGNS GALLERY -->
+    <section id="designs" class="section">
+        <div class="container">
+
+            <h2 class="section-title reveal">Designs Gallery</h2>
+
+            <!-- Back Button -->
+            <div style="margin-top:40px; text-align:center;" class="reveal">
+                <a href="projects.html" class="btn btn-primary">← Back to Projects</a>
+            </div>
+
+            <div class="gallery-grid reveal-stagger">
+
+                <!-- DESIGN 1 -->
+                <div class="custom-card cert-card" data-type="image" data-src="assets/icon.png">
+                    <img src="assets/icon.png" alt="Design 1" style="width:100%; border-radius:10px;">
+                </div>
+
+                <!-- DESIGN 2 -->
+                <div class="custom-card cert-card" data-type="image" data-src="assets/sendnoodles.jpg">
+                    <img src="assets/sendnoodles.jpg" alt="Design 2" style="width:100%; border-radius:10px;">
+                </div>
+
+                <!-- DESIGN 3 -->
+                <div class="custom-card cert-card" data-type="image" data-src="assets/menu1.jpg">
+                    <img src="assets/menu1.jpg" alt="Design 3" style="width:100%; border-radius:10px;">
+                </div>
+
+                <!-- DESIGN 4 -->
+                <div class="custom-card cert-card" data-type="image" data-src="assets/crazy4.jpg">
+                    <img src="assets/crazy4.jpg" alt="Design 4" style="width:100%; border-radius:10px;">
+                </div>
+
+                <!-- DESIGN 5 -->
+                <div class="custom-card cert-card" data-type="image" data-src="assets/tagpuan.jpg">
+                    <img src="assets/tagpuan.jpg" alt="Design 5" style="width:100%; border-radius:10px;">
+                </div>
+
+                <!-- DESIGN 6 -->
+                <div class="custom-card cert-card" data-type="image" data-src="assets/crazy4u2.jpg">
+                    <img src="assets/crazy4u2.jpg" alt="Design 6" style="width:100%; border-radius:10px;">
+                </div>
+
+                <!-- DESIGN 7 -->
+                <div class="custom-card cert-card" data-type="image" data-src="assets/kwekkwek.jpg">
+                    <img src="assets/kwekkwek.jpg" alt="Design 7" style="width:100%; border-radius:10px;">
+                </div>
+
+                <!-- DESIGN 8 -->
+                <div class="custom-card cert-card" data-type="image" data-src="assets/boiledegg.jpg">
+                    <img src="assets/boiledegg.jpg" alt="Design 8" style="width:100%; border-radius:10px;">
+                </div>
+
+                <!-- DESIGN 9 -->
+                <div class="custom-card cert-card" data-type="image" data-src="assets/dr2burgers.jpg">
+                    <img src="assets/dr2burgers.jpg" alt="Design 9" style="width:100%; border-radius:10px;">
+                </div>
+
+                <!-- DESIGN 10 -->
+                <div class="custom-card cert-card" data-type="image" data-src="assets/board.jpg">
+                    <img src="assets/board.jpg" alt="Design 10" style="width:100%; border-radius:10px;">
+                </div>
+
+                <!-- DESIGN 11 -->
+                <div class="custom-card cert-card" data-type="image" data-src="assets/kapepeko.jpg">
+                    <img src="assets/kapepeko.jpg" alt="Design 11" style="width:100%; border-radius:10px;">
+                </div>
+
+                <!-- DESIGN 12 -->
+                <div class="custom-card cert-card" data-type="image" data-src="assets/echoflow.jpg">
+                    <img src="assets/echoflow.jpg" alt="Design 12" style="width:100%; border-radius:10px;">
+                </div>
+
+                <!-- DESIGN 13 -->
+                <div class="custom-card cert-card" data-type="image" data-src="assets/jersey1.png">
+                    <img src="assets/jersey1.png" alt="Design 13" style="width:100%; border-radius:10px;">
+                </div>
+
+                <!-- DESIGN 14 -->
+                <div class="custom-card cert-card" data-type="image" data-src="assets/jersey2.png">
+                    <img src="assets/jersey2.png" alt="Design 14" style="width:100%; border-radius:10px;">
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- MODAL -->
+    <div class="cert-modal" id="certModal">
+
+        <span class="cert-close" id="certClose">×</span>
+
+        <img id="certModalImg" src="" alt="Preview" style="display:none; max-width:90%; max-height:85%; border-radius:12px;">
+
+        <video id="certModalVideo" controls style="display:none; max-width:90%; max-height:85%; border-radius:12px;"></video>
+
+    </div>
+
+    <button id="backToTop" class="back-to-top">↑</button>
+
+    <!-- JS -->
+    <script src="js/main.js" defer></script>
+
+</body>
+</html>
